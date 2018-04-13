@@ -1,0 +1,14 @@
+- [ ] UI for Powerup Switching
+- [ ] Slow Time powerup
+- [ ] Spawn Platform Powerup
+- [ ] Shield (limited) Powerup
+- [ ] Speed Powerup
+- [ ] Spike asset
+- [ ] Moving platform asset
+- [ ] Other assets
+- [ ] Mountain terrain
+- [ ] Level 1
+- [ ] Level 2
+- [ ] ...
+- [ ] Game End UI
+- [ ] Polishing
