@@ -1,5 +1,5 @@
-- [ ] UI for Powerup Switching
-- [ ] Slow Time powerup
+- [x] UI for Powerup Switching
+- [x] Slow Time powerup
 - [ ] Spawn Platform Powerup
 - [x] Shield (limited) Powerup
 - [ ] Speed Powerup
