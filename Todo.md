@@ -3,8 +3,8 @@
 - [ ] Spawn Platform Powerup
 - [ ] Shield (limited) Powerup
 - [ ] Speed Powerup
-- [ ] Spike asset
-- [ ] Moving platform asset
+- [x] Spike asset
+- [x] Moving platform asset
 - [ ] Other assets
 - [ ] Mountain terrain
 - [ ] Level 1
