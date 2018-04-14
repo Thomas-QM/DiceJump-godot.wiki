@@ -1,7 +1,7 @@
 - [ ] UI for Powerup Switching
 - [ ] Slow Time powerup
 - [ ] Spawn Platform Powerup
-- [ ] Shield (limited) Powerup
+- [x] Shield (limited) Powerup
 - [ ] Speed Powerup
 - [x] Spike asset
 - [x] Moving platform asset
