@@ -6,6 +6,7 @@
 - [x] Spike asset
 - [x] Moving platform asset
 - [ ] Other assets
+- [ ] Pause Menu
 - [ ] Mountain terrain
 - [ ] Level 1
 - [ ] Level 2
