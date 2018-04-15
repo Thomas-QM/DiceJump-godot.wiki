@@ -2,7 +2,7 @@
 - [x] Slow Time powerup
 - [ ] Spawn Platform Powerup
 - [x] Shield (limited) Powerup
-- [ ] Speed Powerup
+- [x] Speed Powerup
 - [x] Spike asset
 - [x] Moving platform asset
 - [ ] Other assets
